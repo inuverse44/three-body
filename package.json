@@ -19,7 +19,7 @@
     "check:budget": "node scripts/check-asset-budget.mjs"
   },
   "dependencies": {
-    "@fontsource/stix-two-math": "^5.3.0",
+    "@fontsource/stix-two-math": "^5.3.1",
     "astro": "^7.4.13"
   },
   "devDependencies": {
